@@ -65,7 +65,7 @@ public class MoviesServer {
                 return;
             }
 
-            writeError(exchange, 405, "Method Not Allowed");
+            writeError(exchange, 405, "Не разрешенный метод");
         }
 
         private void handleGet(HttpExchange exchange) throws IOException {
@@ -95,7 +95,7 @@ public class MoviesServer {
 
         private void handlePost(HttpExchange exchange) throws IOException {
             if (!isJsonContentType(exchange)) {
-                writeError(exchange, 415, "Unsupported Media Type");
+                writeError(exchange, 415, "Неподдерживаемый тип носителя");
                 return;
             }
 
@@ -179,7 +179,7 @@ public class MoviesServer {
                 return;
             }
 
-            writeError(exchange, 405, "Method Not Allowed");
+            writeError(exchange, 405, "Не разрешенный метод");
         }
     }
 }
